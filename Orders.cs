@@ -2,10 +2,10 @@
 /*
  * Project:         Program16
  * Date:            December 5th, 2023
- * Developed By:    Paul Hubbs
+ * Developed By:    E. P. Hubbs
  * Class Name:      Orders
  * Purpose:         A class whose objects will be managed by another class - OrdersManager
- * Last Edited:     12/7/23
+ * Last Edited:     9/9/25
 */
 
 using System;

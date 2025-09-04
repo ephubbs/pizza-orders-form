@@ -1,10 +1,10 @@
 ﻿/*
  * Project:         Program16
  * Date:            December 5th, 2023
- * Developed By:    Paul Hubbs
+ * Developed By:    E. P. Hubbs
  * Class Name:      OrderManager
  * Purpose:         A class that manages a collection of Order objects
- * Last Edited:     12/7/23
+ * Last Edited:     9/9/25
 */
 
 using System;
